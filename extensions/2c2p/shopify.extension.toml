@@ -1,0 +1,15 @@
+api_version = "2025-07"
+
+[[extensions]]
+type = "ui_extension"
+name = "2C2P Terminal"
+uid = "38c5d7b2-b788-1e71-a802-2286e2de50328f362291"
+handle = "2c2p-terminal"
+description = "A POS UI extension for the 2C2P Terminal"
+
+[extensions.capabilities]
+network_access = true
+
+[[extensions.targeting]]
+module = "./src/Tile.jsx"
+target = "pos.home.tile.render"
